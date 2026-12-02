@@ -25,6 +25,13 @@
 # Dates for the 2024-25 backfill are decoded from the LinkedIn post IDs (UTC).
 
 posts:
+  - date: 2026-12-02
+    platform: linkedin
+    type: reflection
+    url: "https://www.linkedin.com/posts/semuhisinanoglu_brussels-ai-thinktanks-share-7533922336954097666-G2J7"
+    excerpt: "I was in #Brussels yesterday for a discussion on how think tanks adopt and integrate #AI. It is clear to me that almost every organization now uses AI in one way or another, regardless of size or type. But that goes without saying: adoption is not integration. Here are my reflections following this meeting."
+    portfolio: [aitech]
+    image: /assets/img/post-think-tanks-ai.jpg
   - date: 2026-11-19
     platform: linkedin
     type: event

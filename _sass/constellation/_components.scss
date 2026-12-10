@@ -490,7 +490,11 @@ body.constellation {
     border: 1px solid var(--hair);
     padding: 2px 7px;
     color: var(--cobalt);
-    white-space: nowrap;
+    /* a label wider than its grid column wraps inside the column (2026-12-10: the
+       25-character "UNDP Practitioner's guide" badge ran over the title) */
+    white-space: normal;
+    line-height: 1.5;
+    max-width: 100%;
     justify-self: start;
   }
 

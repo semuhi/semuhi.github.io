@@ -1351,3 +1351,42 @@
     Amid geopolitical competition, the EU should not abandon its commitment to democracy in
     its trade policy. It may shift from democratic conditionality suspensions that target
     partner governments to private-sector regulations.
+
+- id: 59
+  year: 2026
+  month: 12
+  day: 8
+  title: "A practitioner's guide for understanding and addressing polarization I: conceptual foundations and measurement"
+  venue: "UNDP"
+  # the badge names the publisher and the genre (user decision 2026-12-10: type stays
+  # "report"; UNDP's own label is "Guidance note"). A kicker hides the venue on the rows.
+  kicker: "UNDP Practitioner's guide"
+  type: "report"
+  portfolio: ["datahub", "durability"]
+  shelf: "methods"
+  tags: ["dev-cooperation", "polarization"]
+  methods: ["exp", "text", "largen", "qual"]
+  dataset: false
+  featured: false
+  coauthors: "von Schiller"
+  coauthors_full: "Armin von Schiller"
+  # red dashed map edge to the Depolarization Toolkit (user decision 2026-12-10)
+  related_project: "depol-toolkit"
+  url: "https://www.undp.org/publications/practitioners-guide-understanding-and-addressing-polarization-i-conceptual-foundations-and-measurement"
+  # guide cover (undp-guide/linkedin/cover-v5-01.png, scaled to 1236x1600 JPEG); portrait, so contain
+  image: "/assets/img/pub-polarization-guide.jpg"
+  fit: "contain"
+  blurb: "Practitioners should not take polarization data at face value; for five types of data, the guide lists the questions to ask before relying on an estimate."
+  # abstract = the UNDP publication page description, verbatim
+  abstract: >
+    Polarization is more than disagreement—it can turn differences into barriers to dialogue,
+    cooperation, and progress. A Practitioner’s Guide for Understanding and Addressing
+    Polarization I: Conceptual Foundations and Measurement, developed jointly by UNDP and the
+    German Institute of Development and Sustainability (IDOS), equips development
+    practitioners to recognize the many forms polarization can take and measure it accurately.
+    Through practical insights and a critical look at available evidence, it offers an
+    accessible starting point for more informed, context-sensitive approaches to reducing and
+    navigating polarization.
+  links:
+    - label: "Interactive guide"
+      url: "https://www.idos-research.de/tool-understanding-and-addressing-polarization/#start"

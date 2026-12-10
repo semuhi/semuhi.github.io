@@ -25,6 +25,15 @@
 # Dates for the 2024-25 backfill are decoded from the LinkedIn post IDs (UTC).
 
 posts:
+  - date: 2026-12-10
+    platform: linkedin
+    type: publication
+    url: "https://www.linkedin.com/posts/semuhisinanoglu_data-polarization-practitioners-ugcPost-7536801355915788289-7ahC"
+    excerpt: "Practitioners use existing #data or commission new data to measure #polarization. In collaboration with UNDP, Armin and I have prepared this practitioner's guide to help you avoid the main pitfalls. The key takeaway is that #practitioners should not take polarization data at face value. Question framing, data collection methods, and the choice of aggregators for making sense of trends all have implications. The guide covers five types of data (surveys and experiments, expert-coded data, text, administrative data, and qualitative data) and lists, for each, the questions to ask before you rely on an estimate."
+    portfolio: [durability, datahub]
+    item: 59
+    # first frame of his screen recording of the IDOS interactive tool, cropped from the top to 16:9
+    image: /assets/img/post-polarization-guide-tool.jpg
   - date: 2026-12-02
     platform: linkedin
     type: reflection

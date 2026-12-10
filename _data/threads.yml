@@ -93,8 +93,9 @@ datahub:
     desc: >
       A database tracking prosecution of political leaders.
     ids: [13, 26]
+  # 59 (UNDP polarization guide) added 2026-12-10 (user decision)
   - title: Methods
-    ids: [5]
+    ids: [59, 5]
 aitech:
   - title: A tech upgrade for development cooperation
     desc: >

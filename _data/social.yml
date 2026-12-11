@@ -25,6 +25,13 @@
 # Dates for the 2024-25 backfill are decoded from the LinkedIn post IDs (UTC).
 
 posts:
+  - date: 2026-12-11
+    platform: linkedin
+    type: reflection
+    url: "https://www.linkedin.com/posts/semuhisinanoglu_democracy-business-share-7537116031215898625-4z0D"
+    excerpt: "Last week, Daniele and I hosted Matthias Diermeier at the German Institute of Development and Sustainability (IDOS) for a Brown Bag Lunch. He presented on the role of the private sector in protecting #democracy, a topic we cover extensively at IDOS. Despite widespread assumptions and big claims, systematic data on the topic is actually lacking. The German Economic Institute (IW) has been collecting such data for a while. Under which conditions does the #business elite engage in pro-democracy action? I'd like to share a few reflections."
+    portfolio: [business, durability]
+    image: /assets/img/post-iw-brown-bag-companies-democracy.png
   - date: 2026-12-10
     platform: linkedin
     type: publication

@@ -1390,3 +1390,47 @@
   links:
     - label: "Interactive guide"
       url: "https://www.idos-research.de/tool-understanding-and-addressing-polarization/#start"
+
+- id: 60
+  year: 2026
+  month: 12
+  day: 17
+  title: "How autocratising governments use digital strategies to undermine information integrity, and what international actors can do about it: notes from the field"
+  venue: "IDOS Discussion paper"
+  type: "academic-discussion-paper"
+  portfolio: ["durability", "propaganda"]
+  tags: ["dev-cooperation", "turkey", "polarization"]
+  methods: ["exp", "qual"]
+  dataset: false
+  featured: false
+  coauthors: "Breuer"
+  coauthors_full: "Anita Breuer"
+  url: "https://doi.org/10.23661/idp17.2026"
+  # related links for the home map (user decision 2026-12-17); the rel labels are my wording
+  related:
+    - {id: 32, rel: "companion policy brief"}
+    - {id: 12, rel: "builds on"}
+    - {id: 10, rel: "builds on"}
+  # 960px pdftoppm render of the paper cover (page 1 of the IDOS pdf); portrait, so contain
+  image: "/assets/img/pub-digital-strategies-information-integrity.jpg"
+  fit: "contain"
+  blurb: "Autocratising incumbents target the safeguards of information integrity that donors fund; they weaken them, weaponise laws, and instrumentalise GovTech tools."
+  abstract: >
+    Which digital tactics do illiberal incumbents deploy to drive polarisation and justify
+    autocratisation? Which international strategies can counteract these trends? To explore
+    these questions, we bring together our notes from fieldwork conducted in four countries
+    at different stages of autocratisation between 2023 and 2025. For Brazil, Indonesia and
+    Mexico, we draw on 85 semi-structured expert interviews, and for Turkey on two
+    quota-representative online survey experiments (N≈4,600 and N≈1,400). We show that the
+    very safeguards of information integrity on which international cooperation relies are
+    the primary targets of autocratising incumbents. Their strategies take three forms.
+    First, they weaken or abolish these safeguards. Second, they weaponise laws originally
+    designed for other purposes, such as data protection rules. Third, they instrumentalise
+    GovTech tools, which donors expect to increase government transparency and
+    responsiveness, to bolster regime legitimacy. They justify these attacks with recurring
+    narratives that portray safeguards as costly creations of corrupt elites, defame critics
+    along existing identity cleavages, and frame civil society and donors as foreign agents
+    who threaten national security. Finally, we also explore the effectiveness of
+    international narratives and the broader toolkit for countering authoritarian propaganda
+    and protecting information integrity, noting their limitations and the unintended
+    negative effects some may have under certain conditions.

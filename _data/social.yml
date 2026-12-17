@@ -25,6 +25,13 @@
 # Dates for the 2024-25 backfill are decoded from the LinkedIn post IDs (UTC).
 
 posts:
+  - date: 2026-12-17
+    platform: linkedin
+    type: event
+    url: "https://www.linkedin.com/posts/semuhisinanoglu_nairobi-polarization-peacebuilding-ugcPost-7539220742408847360-GOxS"
+    excerpt: "The 4th Global CSO-UN Dialogue on Peacebuilding has concluded. Held this week at the United Nations Office in #Nairobi (UNON), the dialogue brought together civil society, peacebuilders, and UN officials to discuss emerging challenges to partnerships that protect civic spaces amid growing #polarization. I'm happy to represent the German Institute of Development and Sustainability (IDOS) in this dialogue."
+    portfolio: [durability, aitech]
+    image: /assets/img/post-cso-un-dialogue-nairobi.webp
   - date: 2026-12-11
     platform: linkedin
     type: reflection

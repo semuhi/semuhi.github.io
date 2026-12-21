@@ -1434,3 +1434,36 @@
     international narratives and the broader toolkit for countering authoritarian propaganda
     and protecting information integrity, noting their limitations and the unintended
     negative effects some may have under certain conditions.
+
+- id: 61
+  year: 2026
+  month: 12
+  day: 21
+  title: "A Bayesian process-tracing for identifying autocratization onset in highly polarized contexts: evidence from Turkey"
+  venue: "Working paper"
+  type: "academic-working-paper"
+  portfolio: ["datahub"]
+  shelf: "methods"
+  tags: ["turkey", "polarization"]
+  methods: ["qual"]
+  dataset: false
+  featured: false
+  coauthors: "Jafarov"
+  coauthors_full: "Sahib Jafarov"
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7850582"
+  blurb: "Bayesian process-tracing as a transparent framework to identify autocratization onset; 65 elite interviews on Turkey, 2007 to 2011."
+  abstract: >
+    How do scholars agree to label a country as an autocracy? Scholars and pundits often
+    disagree on when an incumbent's actions should be considered as executive
+    aggrandizement, and when a country should be labeled an autocracy, as recent debates on
+    the United States and India show. We argue that Bayesian process-tracing offers a
+    transparent framework for this conversation: it separates disagreements over prior
+    beliefs from disagreements over the weight of evidence. We apply the method to Turkey
+    under Erdoğan (2007-2011), a hard test case because of its high polarization and the
+    popular justifications for the government's democratization reforms ending military
+    tutelage. Drawing on 65 interviews with current and former elite insiders, we show how
+    to evaluate retrospective accounts of former insiders and adjudicate rival hypotheses on
+    the government's motives, including increasing civilian oversight of the military or
+    power consolidation at the expense of constraining institutions. The evidence suggests
+    that the posterior probability of pure civilian oversight motivation is less than 0.1
+    percent.

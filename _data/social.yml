@@ -25,6 +25,13 @@
 # Dates for the 2024-25 backfill are decoded from the LinkedIn post IDs (UTC).
 
 posts:
+  - date: 2026-12-22
+    platform: linkedin
+    type: event
+    url: "https://www.linkedin.com/posts/semuhisinanoglu_ungis-democracy-ai-ugcPost-7541129440106373120-dC6F"
+    excerpt: "Last week, I represented German Institute of Development and Sustainability (IDOS) at Internet Governance Forum (IGF) in Nairobi, which was held under the theme \"Governing the Internet in the Age of Intelligence.\" As of last year, the IGF is a permanent UN forum, and I'm optimistic and encouraged by the fruitful exchanges that took place. This was the first time for me to get together in person with other members of the #UNGIS MCG. Thanks for bringing us together, and it's great to be part of this family. We have a challenging task ahead, and I'm happy to contribute to the conversations around the implementation of the WSIS action lines."
+    portfolio: [aitech]
+    image: /assets/img/post-igf-nairobi-ungis.jpg
   - date: 2026-12-17
     platform: linkedin
     type: publication

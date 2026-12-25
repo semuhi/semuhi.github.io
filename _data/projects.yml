@@ -109,7 +109,7 @@
   card_label: "Political Risk Consultancy"
   title: "Maidan Analytics"
   portfolio: "datahub"
-  years: "2019-24"
+  years: "2019-23"
   host: "Toronto"
   # map_only removed 2026-07-20 (user decision): maidan joins the datahub
   # Initiative section as a second lead card after the hub card.
@@ -129,7 +129,7 @@
   card_label: "Social Impact"
   title: "CityInclusive"
   portfolio: "aitech"
-  years: "2017-18"
+  years: "2017-19"
   host: "Montreal"
   # map_only removed 2026-07-20 (user decision): cityinclusive joins the aitech
   # Initiative section as a second lead card after depol-toolkit.
